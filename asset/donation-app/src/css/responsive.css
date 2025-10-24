@@ -1,0 +1,58 @@
+/ donat ion-app / donation-app / src / css / responsive.css
+
+/* Responsive styles for the donation app */
+
+/* Navbar */
+.navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.navbar .logo {
+    margin: 10px 0;
+}
+
+/* Donation Cards */
+.donation-card {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+
+.donation-card img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* History Section */
+.history-section {
+    padding: 10px;
+}
+
+/* Media Queries */
+@media (min-width: 768px) {
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .donation-card {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .donation-card img {
+        margin-right: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar .account-balance {
+        font-size: 14px;
+    }
+
+    .donation-card {
+        font-size: 14px;
+    }
+}

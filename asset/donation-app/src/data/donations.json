@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Help the Homeless",
+        "info": "Support local shelters and provide essential resources for those in need.",
+        "currentAmount": 1500,
+        "image": "images/homeless.jpg"
+    },
+    {
+        "title": "Save the Environment",
+        "info": "Contribute to initiatives aimed at preserving our planet and promoting sustainability.",
+        "currentAmount": 2500,
+        "image": "images/environment.jpg"
+    },
+    {
+        "title": "Education for All",
+        "info": "Help provide educational resources and opportunities for underprivileged children.",
+        "currentAmount": 3000,
+        "image": "images/education.jpg"
+    }
+]
