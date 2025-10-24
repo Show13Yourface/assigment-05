@@ -54,7 +54,7 @@
             <div class="flex justify-between items-center h-16">
                 <!-- Blog Button (Left) -->
                 <div class="flex-1">
-                    <a href="blog.html"
+                    <a href="/blog.html"
                         class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-lg font-semibold transition-colors duration-200">
                         Blog
                     </a>
@@ -119,8 +119,8 @@
                                 those in need.</p>
                             <div class="mb-4">
                                 <div class="flex justify-between text-sm text-gray-600 mb-1">
-                                    <span></span>
-                                    <span><span class="donation-amount"></span> </span>
+                                    <span>Raised</span>
+                                    <span>$<span class="donation-amount">4200</span> / $8000</span>
                                 </div>
                                 <div class="w-full bg-gray-200 rounded-full h-2">
                                     <div class="bg-blue-600 h-2 rounded-full progress-bar" style="width: 25%"></div>
@@ -245,19 +245,16 @@
     <div id="successModal" class="fixed inset-0 z-50 hidden">
         <div class="modal-backdrop fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4">
             <div class="bg-white rounded-xl shadow-2xl max-w-md w-full slide-in">
+                <h3 class="p-3 text-center text-xl font-bold text-gray-900 mb-2">Thank You!</h3>
                 <div class="p-6 text-center">
                     <div class="w-16 h-16 mx-auto mb-4 bg-green-100 rounded-full flex items-center justify-center">
-                        <svg class="w-8 h-8 text-green-600" fill="currentColor" viewBox="0 0 20 20">
-                            <path fill-rule="evenodd"
-                                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                                clip-rule="evenodd" />
-                        </svg>
+                       <img src="/assets/coin.png" alt="">
                     </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-2">Thank You!</h3>
+                    
                     <p id="modalMessage" class="text-gray-600 mb-6"></p>
                     <button id="closeModal"
                         class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-lg font-semibold transition-colors duration-200">
-                        Close
+                        Close Confirmation
                     </button>
                 </div>
             </div>
@@ -273,7 +270,7 @@
         function formatCurrency(amount) {
             return new Intl.NumberFormat('en-US', {
                 style: 'currency',
-                currency: 'USD'
+                currency: 'BDT'
             }).format(amount);
         }
 
@@ -342,9 +339,9 @@
             if (donationHistory.length === 0) {
                 historyList.innerHTML = `
                     <div class="text-center text-gray-500 py-12">
-                        <svg class="w-16 h-16 mx-auto mb-4 text-gray-300" fill="currentColor" viewBox="0 0 20 20">
+                        <!-- <svg class="w-16 h-16 mx-auto mb-4 text-gray-300" fill="currentColor" viewBox="0 0 20 20">
                             <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
-                        </svg>
+                        </svg> -->
                         <p class="text-lg">No donations yet</p>
                         <p class="text-sm">Your donation history will appear here</p>
                     </div>
@@ -357,9 +354,9 @@
                     <div class="flex items-center justify-between">
                         <div class="flex items-center">
                             <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
-                                <svg class="w-6 h-6 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                                <!-- <svg class="w-6 h-6 text-green-600" fill="currentColor" viewBox="0 0 20 20">
                                     <path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
-                                </svg>
+                                </svg> -->
                             </div>
                             <div>
                                 <h3 class="font-semibold text-gray-900">${donation.title}</h3>
